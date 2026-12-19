@@ -1,4 +1,4 @@
-# POTAT-99 · FNIRSI DMT99 research and firmware workspace
+# FNIRSI DMT99 research and firmware workspace
 
 > **Use at your own risk.** This independent, experimental project is not
 > affiliated with, endorsed by, or supported by FNIRSI. Incorrect firmware or
